@@ -1,0 +1,1 @@
+This is just a couple of files from my unfinished game Tavern Simulator: Adventurers Welcome. It highlights the NPC's pathfinding and movement systems that would then work with waypoints/nodes to help them determine what to do and where to go. 
